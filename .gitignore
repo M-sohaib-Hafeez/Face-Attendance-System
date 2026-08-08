@@ -1,0 +1,27 @@
+# --- Python -----------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+build/
+dist/
+
+# --- Virtual environment ------------------------------------------------
+.venv/
+venv/
+env/
+
+# --- IDE ------------------------------------------------------------------
+.idea/
+.vscode/
+
+# --- OS ---------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+
+# --- Project data (sensitive - keep local only) --------------------------------
+# attendance.db and photos/ hold real students' biometric face captures;
+# the .xlsx is the roster workbook with phone/email/address/DOB.
+data/attendance.db
+data/photos/
+data/*.xlsx
